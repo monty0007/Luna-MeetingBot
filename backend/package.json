@@ -1,0 +1,30 @@
+{
+  "name": "luna-backend",
+  "version": "1.0.0",
+  "description": "Luna AI Meeting Bot — Express API + bot runner",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "bot": "node luna.js",
+    "save-session": "node save-session.js",
+    "dashboard": "concurrently -n backend,frontend -c cyan,magenta \"node server.js\" \"npm --prefix ../frontend run dev\"",
+    "build": "npm --prefix ../frontend run build",
+    "install:all": "npm install && npm --prefix ../frontend install",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:push": "prisma db push"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.7.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "openai": "^6.33.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prisma": "^6.7.0"
+  }
+}

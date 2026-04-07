@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+backend/.venv/
+
+# Secrets — never commit this
+backend/.env
+
+# Saved browser session (contains auth cookies — keep private)
+backend/session.json
+backend/chrome-profile/
+
+# Meeting recordings and outputs
+backend/meetings/
+
+# macOS
+.DS_Store
